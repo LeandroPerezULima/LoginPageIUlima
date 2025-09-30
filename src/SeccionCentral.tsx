@@ -6,8 +6,11 @@ const SeccionCentral = () => {
     return <div>
               { /* Esto es un comentario*/ }
               <Titulo />
-              <img className="Logo"
+              <div style={{textAlign: "center"}}>
+                <img className="Logo"
               src="/img/Universidad_de_Lima_logo.svg.png" alt=""/>
+              </div>
+              
               <FormularioLogin />
             </div>
 }

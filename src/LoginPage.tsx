@@ -1,12 +1,13 @@
 import SeccionCentral from "./SeccionCentral"
+import "./LoginPage.css"
 
 const LoginPage = () => {
-    return <div>
+    return <div className="page">
       <div className = "row">
           <div className = "col">
             &nbsp;
           </div>
-          <div className = "col">
+          <div className = "col caja1">
             <SeccionCentral/>
           </div>
           <div className = "col">

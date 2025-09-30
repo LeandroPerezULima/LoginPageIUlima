@@ -1,0 +1,16 @@
+.btn{
+    margin: 10px;
+    width: 94%;
+}
+
+.Password{
+    border-radius: 20px;
+    margin: 10px;
+    color: white;
+}
+
+.Usuario{
+    border-radius: 20px;
+    margin: 10px;
+    color: white;
+}

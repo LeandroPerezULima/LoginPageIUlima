@@ -1,0 +1,18 @@
+.row{
+    align-items: flex-start;
+}
+
+
+
+.caja1{
+    background-color: #333;
+    padding: 20px;
+    border-radius: 20px;
+    height: 600px;
+}
+
+.page{
+    padding-top: 200px;
+}
+
+
